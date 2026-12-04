@@ -1,12 +1,12 @@
 {
-  "source": "https://micm.gob.do/wp-content/uploads/2026/11/AVISO-PRE.-SEM.CORTE-28-NOV-04-DIC-DE-2026.pdf",
-  "updated_at_utc": "2026-11-28T06:01:58Z",
+  "source": "https://micm.gob.do/wp-content/uploads/2026/12/AVISO-PRE.-SEM.CORTE-05-11-DIC-DE-2026.pdf",
+  "updated_at_utc": "2026-12-04T20:13:51Z",
   "week": {
-    "start_date": "2026-11-28",
-    "end_date": "2026-12-04",
-    "label": "Vigente: 28 nov – 4 dic 2026"
+    "start_date": null,
+    "end_date": null,
+    "label": null
   },
-  "week_label": "Vigente: 28 nov – 4 dic 2026",
+  "week_label": null,
   "currency": "DOP",
   "items": [
     {
@@ -52,31 +52,31 @@
     {
       "label": "Avtur",
       "key": "avtur",
-      "price_dop": 275.93,
+      "price_dop": 279.92,
       "unit": "galon",
       "change": {
-        "type": "down",
-        "amount_dop": -27.73
+        "type": "up",
+        "amount_dop": 3.99
       }
     },
     {
       "label": "Kerosene",
       "key": "kerosene",
-      "price_dop": 312.9,
+      "price_dop": 317.7,
       "unit": "galon",
       "change": {
-        "type": "down",
-        "amount_dop": -29.6
+        "type": "up",
+        "amount_dop": 4.8
       }
     },
     {
       "label": "Fueloil #6",
       "key": "fueloil_6",
-      "price_dop": 162.72,
+      "price_dop": 167.94,
       "unit": "galon",
       "change": {
-        "type": "down",
-        "amount_dop": -4.15
+        "type": "up",
+        "amount_dop": 5.22
       }
     },
     {
@@ -92,41 +92,41 @@
     {
       "label": "Cilindro 100 lb",
       "key": "cilindro_100_lb",
-      "price_dop": 3380.09,
+      "price_dop": 3379.88,
       "unit": "cilindro",
       "change": {
-        "type": "same",
-        "amount_dop": 0.0
+        "type": "down",
+        "amount_dop": -0.21
       }
     },
     {
       "label": "Cilindro 50 lb",
       "key": "cilindro_50_lb",
-      "price_dop": 1690.05,
+      "price_dop": 1689.94,
       "unit": "cilindro",
       "change": {
-        "type": "same",
-        "amount_dop": 0.0
+        "type": "down",
+        "amount_dop": -0.11
       }
     },
     {
       "label": "Cilindro 25 lb",
       "key": "cilindro_25_lb",
-      "price_dop": 845.02,
+      "price_dop": 844.97,
       "unit": "cilindro",
       "change": {
-        "type": "same",
-        "amount_dop": 0.0
+        "type": "down",
+        "amount_dop": -0.05
       }
     },
     {
       "label": "Cilindro 15 lb",
       "key": "cilindro_15_lb",
-      "price_dop": 507.01,
+      "price_dop": 506.98,
       "unit": "cilindro",
       "change": {
-        "type": "same",
-        "amount_dop": 0.0
+        "type": "down",
+        "amount_dop": -0.03
       }
     }
   ]

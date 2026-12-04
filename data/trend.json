@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T01:34:48.908837Z",
+  "updated_at_utc": "2026-12-04T20:13:52.037991Z",
   "currency": "DOP",
   "series": {
     "gasolina_premium": [
@@ -2885,6 +2885,12 @@
       },
       {
         "date": "2026-11-28",
+        "price_dop": 362.1,
+        "delta_abs": 0.0,
+        "delta_pct": 0.0
+      },
+      {
+        "date": "2026-12-04",
         "price_dop": 362.1,
         "delta_abs": 0.0,
         "delta_pct": 0.0
@@ -5776,6 +5782,12 @@
         "price_dop": 317.5,
         "delta_abs": 0.0,
         "delta_pct": 0.0
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 317.5,
+        "delta_abs": 0.0,
+        "delta_pct": 0.0
       }
     ],
     "gasoil_regular": [
@@ -8655,6 +8667,12 @@
       },
       {
         "date": "2026-11-28",
+        "price_dop": 270.8,
+        "delta_abs": 0.0,
+        "delta_pct": 0.0
+      },
+      {
+        "date": "2026-12-04",
         "price_dop": 270.8,
         "delta_abs": 0.0,
         "delta_pct": 0.0
@@ -11546,6 +11564,12 @@
         "price_dop": 322.1,
         "delta_abs": 0.0,
         "delta_pct": 0.0
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 322.1,
+        "delta_abs": 0.0,
+        "delta_pct": 0.0
       }
     ],
     "kerosene": [
@@ -14434,6 +14458,12 @@
         "price_dop": 312.9,
         "delta_abs": -29.6,
         "delta_pct": -8.6423
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 317.7,
+        "delta_abs": 4.8,
+        "delta_pct": 1.534
       }
     ],
     "glp": [
@@ -17322,6 +17352,12 @@
         "price_dop": 135.2,
         "delta_abs": 0.0,
         "delta_pct": 0.0
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 135.2,
+        "delta_abs": 0.0,
+        "delta_pct": 0.0
       }
     ],
     "avtur": [
@@ -20144,6 +20180,12 @@
         "price_dop": 275.93,
         "delta_abs": -27.73,
         "delta_pct": -9.1319
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 279.92,
+        "delta_abs": 3.99,
+        "delta_pct": 1.446
       }
     ],
     "fueloil_6": [
@@ -22156,6 +22198,12 @@
         "price_dop": 162.72,
         "delta_abs": -4.15,
         "delta_pct": -2.487
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 167.94,
+        "delta_abs": 5.22,
+        "delta_pct": 3.208
       }
     ],
     "cilindro_100_lb": [
@@ -24168,6 +24216,12 @@
         "price_dop": 3380.09,
         "delta_abs": 0.02,
         "delta_pct": 0.0006
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 3379.88,
+        "delta_abs": -0.21,
+        "delta_pct": -0.0062
       }
     ],
     "cilindro_50_lb": [
@@ -26180,6 +26234,12 @@
         "price_dop": 1690.05,
         "delta_abs": 0.01,
         "delta_pct": 0.0006
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 1689.94,
+        "delta_abs": -0.11,
+        "delta_pct": -0.0065
       }
     ],
     "cilindro_25_lb": [
@@ -28192,6 +28252,12 @@
         "price_dop": 845.02,
         "delta_abs": 0.0,
         "delta_pct": 0.0
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 844.97,
+        "delta_abs": -0.05,
+        "delta_pct": -0.0059
       }
     ],
     "cilindro_15_lb": [
@@ -30204,6 +30270,12 @@
         "price_dop": 507.01,
         "delta_abs": 0.0,
         "delta_pct": 0.0
+      },
+      {
+        "date": "2026-12-04",
+        "price_dop": 506.98,
+        "delta_abs": -0.03,
+        "delta_pct": -0.0059
       }
     ]
   },
