@@ -1,6 +1,6 @@
 {
-  "source": "https://micm.gob.do/wp-content/uploads/2026/12/AVISO-PRE.-SEM.CORTE-26-DIC-2026-01-ENE-2027.pdf",
-  "updated_at_utc": "2026-12-25T18:13:40Z",
+  "source": "https://micm.gob.do/wp-content/uploads/2026/12/AVISO-PRE.-SEM.CORTE-02-08-ENERO-2027.pdf",
+  "updated_at_utc": "2027-01-01T19:21:30Z",
   "week": {
     "start_date": null,
     "end_date": null,
@@ -52,31 +52,31 @@
     {
       "label": "Avtur",
       "key": "avtur",
-      "price_dop": 244.92,
+      "price_dop": 239.5,
       "unit": "galon",
       "change": {
-        "type": "up",
-        "amount_dop": 0.48
+        "type": "down",
+        "amount_dop": -5.42
       }
     },
     {
       "label": "Kerosene",
       "key": "kerosene",
-      "price_dop": 280.5,
+      "price_dop": 274.9,
       "unit": "galon",
       "change": {
-        "type": "up",
-        "amount_dop": 0.8
+        "type": "down",
+        "amount_dop": -5.6
       }
     },
     {
       "label": "Fueloil #6",
       "key": "fueloil_6",
-      "price_dop": 163.87,
+      "price_dop": 161.93,
       "unit": "galon",
       "change": {
-        "type": "same",
-        "amount_dop": 0.0
+        "type": "down",
+        "amount_dop": -1.94
       }
     },
     {
